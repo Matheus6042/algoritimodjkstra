@@ -10,4 +10,5 @@
         <maven.compiler.release>25</maven.compiler.release>
         <exec.mainClass>com.mycompany.algoritmodjkstra.Algoritmodjkstra</exec.mainClass>
     </properties>
+    <name>algoritimodjkstra</name>
 </project>
